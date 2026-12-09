@@ -1,0 +1,106 @@
+# Task Management REST API
+
+## Overview
+The Task Management REST API is a backend application that allows users to manage tasks. It provides endpoints to create, view, update, and delete tasks, as well as retrieve task statistics.
+
+The project is built using Node.js, Express, MongoDB, and Mongoose.
+
+## Features
+- Create a new task
+- Retrieve all tasks
+- Retrieve a task by its ID
+- Update task details
+- Delete a task
+- View task statistics
+- Store task data in MongoDB
+- Handle JSON requests and responses
+
+## Technologies Used
+- **Node.js** – JavaScript runtime
+- **Express.js** – Backend framework
+- **MongoDB** – Database
+- **Mongoose** – MongoDB object modeling
+- **Postman** – API testing
+
+## Getting Started
+
+### Requirements
+- Node.js and npm
+- MongoDB
+- Postman or another API testing tool
+
+### Installation
+
+1. Clone or download this repository.
+2. Open the project folder in your terminal.
+3. Install the required packages:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure your MongoDB connection in the database configuration file.
+5. Start the server:
+
+   ```bash
+   node server.js
+   ```
+
+The server runs on:
+
+```text
+http://localhost:3000
+```
+
+## API Endpoints
+
+Base URL: `http://localhost:3000/api/tasks`
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Retrieve all tasks |
+| GET | `/:id` | Retrieve a task by ID |
+| GET | `/stats` | Retrieve task statistics |
+| POST | `/` | Create a task |
+| PATCH | `/:id` | Update a task |
+| DELETE | `/:id` | Delete a task |
+
+## Testing the API
+Use Postman to test the endpoints.
+
+1. Start the server.
+2. Open Postman.
+3. Enter the required endpoint and HTTP method.
+4. Add JSON data in the request body when creating or updating a task.
+5. Send the request and check the response.
+
+## Project Structure
+
+```text
+task-management-api/
+├── config/
+│   └── db.js
+├── controllers/
+│   └── taskController.js
+├── models/
+│   └── taskModel.js
+├── routes/
+│   └── taskRoutes.js
+├── server.js
+├── package.json
+└── README.md
+```
+
+*Update the file names or folders above to match your actual project structure.*
+
+## Database
+The application uses MongoDB to store task information. Mongoose is used to define the task model and interact with the database.
+
+## Future Improvements
+- User authentication and authorization
+- Task priority and due-date reminders
+- Pagination and advanced filtering
+- Deployment to a cloud platform
+
+## Author
+Created as a project to practice building REST APIs with Node.js, Express, MongoDB, and Mongoose.
